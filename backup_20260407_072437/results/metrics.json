@@ -1,0 +1,114 @@
+{
+  "accuracy": {
+    "accuracy": 0.2597644141351519,
+    "mean_inference_time_ms": 2.6174989902522356,
+    "confusion_matrix": [
+      [
+        419,
+        0,
+        0,
+        0
+      ],
+      [
+        386,
+        0,
+        0,
+        0
+      ],
+      [
+        386,
+        0,
+        0,
+        0
+      ],
+      [
+        422,
+        0,
+        0,
+        0
+      ]
+    ],
+    "per_class": {
+      "Neutral": {
+        "precision": 0.2597644141351519,
+        "recall": 1.0,
+        "f1-score": 0.4124015748031496,
+        "support": 419.0
+      },
+      "Happy": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 386.0
+      },
+      "Sad": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 386.0
+      },
+      "Angry": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 422.0
+      },
+      "accuracy": 0.2597644141351519,
+      "macro avg": {
+        "precision": 0.06494110353378797,
+        "recall": 0.25,
+        "f1-score": 0.1031003937007874,
+        "support": 1613.0
+      },
+      "weighted avg": {
+        "precision": 0.0674775508509787,
+        "recall": 0.2597644141351519,
+        "f1-score": 0.10712725346715417,
+        "support": 1613.0
+      }
+    }
+  },
+  "latency": {
+    "mean_ms": 2.5407719999202527,
+    "std_ms": 0.2418441039513863,
+    "min_ms": 2.3197999980766326,
+    "max_ms": 3.432499972404912,
+    "p99_ms": 3.3832970011280854,
+    "estimated_cycles": 800,
+    "estimated_latency_ms": 0.008,
+    "throughput_samples_per_sec": 125000.0
+  },
+  "power": {
+    "avg_hidden_spikes": 6400.0,
+    "avg_output_spikes": 393.0,
+    "avg_synaptic_operations": 229952.0,
+    "energy_per_inference_pJ": 230631.3,
+    "event_driven_savings": "85%"
+  },
+  "resource": {
+    "neurons": {
+      "hidden": 64,
+      "output": 4,
+      "total": 68
+    },
+    "synapses": 2304,
+    "memory": {
+      "bits": 36864,
+      "kb": 4.5
+    },
+    "fpga_estimate": {
+      "luts": 8008,
+      "flip_flops": 2176,
+      "bram_36k": 1,
+      "dsp_slices": 0
+    },
+    "asic_estimate_um2": 80080
+  },
+  "throughput": {
+    "software_simulation_hz": 100.0,
+    "hardware_projected_hz": 1000000.0,
+    "hardware_batched_hz": 1000000.0,
+    "latency_hidden_us": 0.64,
+    "real_time_capable": true
+  }
+}
