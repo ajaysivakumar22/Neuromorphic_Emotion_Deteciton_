@@ -9,10 +9,16 @@ venv/
 ENV/
 .idea/
 .vscode/
-data/processed/
-data/spikes/
-results/logs/
-results/plots/
-results/metrics.json
+
+# Keep data and results but ignore large/temp files
+data/processed/*.csv
+data/spikes/*.npy
+results/logs/*.log
 hardware/simulation/work/
 waveform.vcd
+
+!data/processed/.gitkeep
+!data/spikes/.gitkeep
+!results/.gitkeep
+!results/plots/.gitkeep
+!results/logs/.gitkeep
